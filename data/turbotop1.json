@@ -8,5 +8,11 @@
     "fps": "CBF",
     "percentToQualify": 100,
     "records": [
+         {
+            "user": "Angopr",
+            "link": "https://youtu.be/su1yzULaYPY?is=584YyONNki7nJF5n",
+            "percent": 100,
+            "hz": "CBF"
+        }
     ]
 }
