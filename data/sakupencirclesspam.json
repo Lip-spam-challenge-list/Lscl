@@ -6,7 +6,7 @@
     "verifier": "ad3usgmd",
     "verification": "https://www.youtube.com/watch?v=-e1f7YgTTTc",
     "percentToQualify": 100,
-    "fps": CBF,
+    "fps": "CBF",
     "records": [
     ]
 }
