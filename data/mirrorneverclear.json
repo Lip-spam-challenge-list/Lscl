@@ -8,5 +8,11 @@
     "fps": "CBF",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "GdMirror",
+            "link": "",
+            "percent": 100,
+            "hz": "russia"
+        }
     ]
 }
