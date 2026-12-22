@@ -42,6 +42,12 @@
             "link": "https://www.youtube.com/live/TSl36ENDjFo",
             "percent": 100,
             "hz": 60
+         },
+        {
+            "user": "Pica pau",
+            "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1541231385983975434",
+            "percent": 100,
+            "hz": "60"
          }
     ]
 }
