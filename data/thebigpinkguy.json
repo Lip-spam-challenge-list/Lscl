@@ -49,6 +49,12 @@
             "link": "https://www.youtube.com/live/FBtCKQa0R8w",
             "percent": 100,
             "hz": "rip livestream"
+        },
+        {
+            "user": "bird",
+            "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1525385358232125603",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
