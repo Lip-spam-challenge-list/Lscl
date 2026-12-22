@@ -5,7 +5,7 @@
     "creators": ["pixelfactorial"],
     "verifier": "ClawBuckle",
     "verification": "https://youtu.be/PcwVQvke5vU",
-    "fps": "CBF",
+    "fps": "Any",
     "percentToQualify": 100,
     "records": [
                                                                                                       {
@@ -49,6 +49,12 @@
             "link": "https://www.youtube.com/live/FBtCKQa0R8w",
             "percent": 100,
             "hz": "rip livestream"
+         },
+        {
+            "user": "Zalgo",
+            "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1524767670522609676",
+            "percent": 100,
+            "hz": "144"
          }
     ]
 }
