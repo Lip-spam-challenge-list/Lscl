@@ -25,6 +25,12 @@
             "link": "https://www.youtube.com/live/TSl36ENDjFo",
             "percent": 100,
             "hz": 60
+         },
+        {
+            "user": "bird",
+            "link": "https://youtu.be/5c-Xt4JFPJc",
+            "percent": 100,
+            "hz": "60"
          }
     ]
 }
