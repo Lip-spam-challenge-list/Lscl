@@ -8,5 +8,11 @@
     "fps": "67",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "aelzfr",
+            "link": "https://www.youtube.com/live/FBtCKQa0R8w",
+            "percent": 100,
+            "hz": "67"
+         }
     ]
 }
