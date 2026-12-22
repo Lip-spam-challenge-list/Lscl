@@ -49,6 +49,12 @@
             "link": "https://youtu.be/gzXoq6xucxg?si=vSx7XDxNskm3PBtK",
             "percent": 100,
             "hz": 60
-        }
+        },
+        {
+            "user": "aelzfr",
+            "link": "https://www.youtube.com/live/FBtCKQa0R8w",
+            "percent": 100,
+            "hz": "60"
+         }
     ]
 }
