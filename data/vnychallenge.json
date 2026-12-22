@@ -19,6 +19,12 @@
             "link": "https://youtu.be/n2R5lMeNDIM?is=prYE6mIj1-pxJfak",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "Gabrix",
+            "link": "https://www.youtube.com/watch?v=lHmfDyu504w",
+            "percent": 100,
+            "hz": "60"
         }
     ]
 }
