@@ -8,6 +8,12 @@
     "fps": "CBF",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "RedBerylGD",
+            "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1475226188321657055",
+            "percent": 100,
+            "hz": CBF
+         }
     ]
 }
 
