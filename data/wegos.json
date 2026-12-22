@@ -42,6 +42,12 @@
             "link": "https://www.youtube.com/live/TSl36ENDjFo",
             "percent": 100,
             "hz": 60
-        }
+        },
+        {
+            "user": "Aut0Plays",
+            "link": "https://youtu.be/yW2QTBbvHog",
+            "percent": 100,
+            "hz": "60"
+         }
     ]
 }
