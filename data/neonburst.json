@@ -31,6 +31,12 @@
             "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1476275891310039050",
             "percent": 100,
             "hz": 60
-        }
+        },
+        {
+            "user": "aelzfr",
+            "link": "https://www.youtube.com/live/FBtCKQa0R8w",
+            "percent": 100,
+            "hz": "60"
+         }
     ]
 }
