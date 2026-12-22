@@ -7,5 +7,11 @@
     "verification": "https://youtu.be/tCvEA2pXHw0",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "aelzfr",
+            "link": "https://www.youtube.com/live/FBtCKQa0R8w",
+            "percent": 100,
+            "hz": "60"
+        }
     ]
 }
