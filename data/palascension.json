@@ -8,5 +8,11 @@
     "fps": "60",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "Xed",
+            "link": "https://medal.tv/games/geometry-dash/clips/mD6sVmIfA5bph9GQa?invite=cr-MSxzMHIsNDI2OTQ3NzUx",
+            "percent": 100,
+            "hz": 60
+        }
     ]
 }
