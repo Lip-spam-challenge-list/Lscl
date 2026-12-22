@@ -60,7 +60,13 @@
             "link": "https://www.youtube.com/live/FBtCKQa0R8w",
             "percent": 100,
             "hz": "60"
-        }
+        },
+        {
+            "user": "Aut0Plays",
+            "link": "https://youtu.be/hWLisHgcf4Y",
+            "percent": 100,
+            "hz": "60"
+         }
     ]
 }
 
