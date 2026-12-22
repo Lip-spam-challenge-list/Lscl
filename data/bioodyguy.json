@@ -13,6 +13,12 @@
             "link": "https://www.youtube.com/watch?v=IGiL7wE6UU0",
             "percent": 100,
             "hz": "CBF"
-        }
+        },
+        {
+            "user": "aelzfr",
+            "link": "https://www.youtube.com/live/FBtCKQa0R8w",
+            "percent": 100,
+            "hz": "60"
+         }
     ]
 }
