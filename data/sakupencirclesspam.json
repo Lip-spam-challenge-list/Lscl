@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "fps": "CBF",
     "records": [
+        {
+            "user": "tFluffy",
+            "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1585369670918344764",
+            "percent": 100,
+            "hz": "CBF"
+        }
     ]
 }
