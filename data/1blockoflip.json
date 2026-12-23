@@ -7,5 +7,12 @@
     "verification": "https://www.youtube.com/watch?v=EXoT06umw_w",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "pollop5575",
+            "link": "https://youtu.be/mr2zrUf8WMg?si=RxmvtOhaDdVdfDXw",
+            "percent": 100,
+            "hz": "60"
+        }    
     ]
 }
+
