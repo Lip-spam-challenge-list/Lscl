@@ -22,8 +22,14 @@ export default {
         </main>
         <main v-else class="page-list">
             <div class="list-container">
+                <input
+                    v-model="search"
+                    type="text"
+                    placeholder="🔍 Search level..."
+                    style="width: 90%; margin: 12px auto 4px; display: block; padding: 10px 14px; border-radius: 8px; border: 1px solid rgba(128,128,128,0.35); background: transparent; color: inherit; font-family: inherit; font-size: 0.95rem;"
+                />
                 <table class="list" v-if="list">
-                    <tr v-for="([level, err], i) in list">
+                    <tr v-for="([level, err], i) in list" v-show="!search || (level?.name && level.name.toLowerCase().includes(search.toLowerCase()))">
                         <td class="rank">
                             <p v-if="i + 1 <= 1000" class="type-label-lg">#{{ i + 1 }}</p>
                             <p v-else class="type-label-lg">Legacy</p>
@@ -154,7 +160,8 @@ export default {
         </main>
     `,
     data: () => ({
-        list: [],
+        list: [],        
+        search: "",
         editors: [],
         loading: true,
         selected: 0,
