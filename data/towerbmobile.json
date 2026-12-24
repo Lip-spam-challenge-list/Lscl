@@ -9,17 +9,23 @@
     "percentToQualify": 100,
     "records": [
         {
-            "user": "pollop5575",
-            "link": "https://youtu.be/rxJqHnOpaLA?si=V7w5s_BFT1pQfhu-",
-            "percent": 100,
-            "hz": "CBF"
-        },
-        {
             "user": "blessed",
-            "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1585544893869203548",
+            "link": "https://youtu.be/QtwJDW8j7iM?si=F6X4MbAPFxyoC2ER",
             "percent": 100,
             "hz": "60"
-        }
+         },
+        {
+            "user": "CoffeChips",
+            "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1562821713606086748",
+            "percent": 100,
+            "hz": 60
+         },
+        {
+            "user": "pollop5575",
+            "link": "https://youtu.be/rxJqHnOpaLA?si=mD_uo8baj3cB8I65",
+            "percent": 100,
+            "hz": 120
+         }
     ]
 }
 
