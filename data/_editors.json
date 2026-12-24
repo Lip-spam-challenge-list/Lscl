@@ -25,6 +25,11 @@
         "link": "https://www.youtube.com/@Skithy"
     },
     {
+        "role": "helper",
+        "name": "pollop5575",
+        "link": "https://www.youtube.com/@LOLPOL5575"
+    },
+    {
         "role": "dev",
         "name": "Prometheus",
         "link": "https://www.youtube.com/@Prometheus_Alt"
@@ -38,5 +43,10 @@
         "role": "dev",
         "name": "ClawBuckle",
         "link": "https://www.youtube.com/@EFG1tMSZ0Z"
+    },
+    {
+        "role": "dev",
+        "name": "pollop5575",
+        "link": "https://www.youtube.com/@Prometheus_Alt"
     }
 ]
