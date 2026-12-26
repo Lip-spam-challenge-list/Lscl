@@ -7,5 +7,11 @@
     "verification": "https://youtu.be/wU1D9f7NO10?si=Q-4Qxt3A0jJua2M1",
     "fps": "120",
     "percentToQualify": 100,
-    "records": [ ]
-}
+    "records": [
+        {
+            "user": "G1rcy",
+            "link": "https://youtu.be/DnNaH-ZTqK4?si=sSTMDCJxEtcWUBAX",
+            "percent": 100,
+            "hz": "120"
+        }
+    ]
