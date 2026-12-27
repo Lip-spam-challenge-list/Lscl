@@ -26,9 +26,16 @@ export default {
                         Leaderboard may be incorrect, as the following levels could not be loaded: {{ err.join(', ') }}
                     </p>
                 </div>
-                <div class="board-container">
+                                <div class="board-container">
+                    <input
+                        v-model="search"
+                        type="text"
+                        placeholder="Search players..."
+                        style="width: 90%; margin: 16px auto 8px; display: block; padding: 12px 16px; border-radius: 8px; border: 1.5px solid rgba(150, 150, 150, 0.4); background: transparent; color: inherit; font-family: inherit; font-size: 1rem; outline: none;"
+                    />
                     <table class="board">
-                        <tr v-for="(ientry, i) in leaderboard">
+                        <tr v-for="(ientry, i) in leaderboard" v-show="!search || (ientry.user && ientry.user.toLowerCase().includes(search.toLowerCase()))">
+
                             <td class="rank">
                                 <p class="type-label-lg">#{{ i + 1 }}</p>
                             </td>
