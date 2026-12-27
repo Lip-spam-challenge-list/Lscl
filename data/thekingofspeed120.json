@@ -8,5 +8,12 @@
     "fps": "120",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "pollop5575",
+            "link": "https://youtu.be/AdhQjBiKuKg?si=JfcuEuFm0_eG4VB5",
+            "percent": 100,
+            "hz": "120"
+        }
     ]
 }
+
