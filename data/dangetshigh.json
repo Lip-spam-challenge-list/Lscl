@@ -30,8 +30,14 @@
             "user": "Ceskaos",
             "link": "https://youtu.be/beZP2ftZ1OQ?si=AXpQf3V2hv11HJLB",
             "percent": 100,
+            "hz": "60"
+        },
+        {
+            "user": "pollop5575",
+            "link": "https://youtu.be/bvJUFFKYYCA?si=CiFLS0SZxXc2vFUq",
+            "percent": 100,
             "hz": "CBF"
-         }
+        }
     ]
 }
 
