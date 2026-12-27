@@ -12,7 +12,9 @@ export default {
         loading: true,
         selected: 0,
         err: [],
+        search: "",
     }),
+
     template: `
         <main v-if="loading">
             <Spinner></Spinner>
