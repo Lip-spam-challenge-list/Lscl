@@ -10,6 +10,11 @@
         "link": "https://www.youtube.com/@EFG1tMSZ0Z"
     },
     {
+        "role": "owner",
+        "name": "blessed",
+        "link": "https://www.youtube.com/@WblessedGD"
+    },
+    {
         "role": "admin",
         "name": "Wowoski",
         "link": "https://www.youtube.com/@wspam"
@@ -25,7 +30,7 @@
         "link": "https://www.youtube.com/@Skithy"
     },
     {
-        "role": "helper",
+        "role": "owner",
         "name": "pollop5575",
         "link": "https://www.youtube.com/@LOLPOL5575"
     },
