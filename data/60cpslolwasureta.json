@@ -8,5 +8,12 @@
     "fps": "120",
     "percentToQualify": 100,
     "records": [
+        {
+            "user": "Angopr",
+            "link": "https://youtu.be/Wp9SOBvR9X8?si=cJQ_GR4z8mQlO0-J",
+            "percent": 100,
+            "hz": "60"
+        }
     ]
 }
+
