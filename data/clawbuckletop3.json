@@ -30,7 +30,14 @@
             "user": "Gabrix",
             "link": "https://www.youtube.com/watch?v=H6lWO_neJWc",
             "percent": 100,
-            "hz": 60
+            "hz": "60"
+        },
+        {
+            "user": "pollop5575",
+            "link": "https://youtu.be/VAmnHik6myg?si=x5o6NMei0lh8MVPX",
+            "percent": 100,
+            "hz": "60"
         }
     ]
 }
+
