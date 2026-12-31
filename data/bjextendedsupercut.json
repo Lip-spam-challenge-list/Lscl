@@ -8,5 +8,10 @@
     "percentToQualify": 100,
     "fps": "CBF",
     "records": [
+        {
+            "user": "maya",
+            "link": "https://youtu.be/KQ_4CEXIhLY?si=N9aBqkNZ1Te81ULJ",
+            "percent": 100,
+            "hz": "CBF"
+        }
     ]
-}
