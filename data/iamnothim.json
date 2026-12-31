@@ -18,13 +18,13 @@
             "user": "Dan",
             "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/14846486384529900342",
             "percent": 100,
-            "hz": 60
+            "hz": 80
         },
         {
             "user": "Pica pau",
             "link": "https://discord.com/channels/1430372330252664965/1463186280715391090/1541233062048694332",
             "percent": 100,
-            "hz": "60"
+            "hz": "80"
         },
         {
             "user": "pollop5575",
@@ -36,7 +36,7 @@
             "user": "Ceskaos",
             "link": "https://youtu.be/yHyQTtkQhEk?si=imlBE5mOkHt4xEvk",
             "percent": 100,
-            "hz": "60"
+            "hz": "80"
         }
     ]
 }
