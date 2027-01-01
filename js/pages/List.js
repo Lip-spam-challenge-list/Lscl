@@ -52,9 +52,10 @@ export default {
                             <div class="type-title-sm">Points when completed</div>
                             <p>{{ score(selected + 1, 100, level.percentToQualify) }}</p>
                         </li>
-                        <li>
+                                                <li>
                             <div class="type-title-sm">ID</div>
-                            <p>{{ level.id }}</p>
+                                                       <p @click="navigator.clipboard.writeText(level.id); $event.target.innerText = 'Copied!'; setTimeout(() => $event.target.innerText = level.id, 1200)" style="cursor: pointer;" title="Click to copy ID">{{ level.id }}</p>
+
                         </li>
                         <li>
                             <div class="type-title-sm">Fps</div>
@@ -75,10 +76,10 @@ export default {
                             </td>
                             <td class="mobile">
                                 <img v-if="record.mobile" :src="\`/assets/phone-landscape\${store.dark ? '-dark' : ''}.svg\`" alt="Mobile">
-                            </td>
-                            <td class="hz">
-                                <p>{{ record.hz }}Hz</p>
-                            </td>
+                                                            </td>
+                                <td class="hz">
+                                    <p>{{ record.hz === 'CBF' ? 'CBF' : record.hz + 'Hz' }}</p>
+                                </td>
                         </tr>
                     </table>
                 </div>
